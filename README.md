@@ -4,6 +4,8 @@ PhotoBridge is a lightweight, local web application that runs on a Windows host 
 
 **Live on the Microsoft Store now:** https://aka.ms/AA132oh6
 
+![PhotoBridge Image](tests/resources/medium.png)
+
 ---
 
 ## 🚀 How to Start (Quick Run)
