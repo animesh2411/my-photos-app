@@ -8,15 +8,29 @@ PhotoBridge is a lightweight, local web application that runs on a Windows host 
 
 ---
 
+## 🤔 Why not just browse photos on the laptop directly?
+
+Fair question — and worth answering directly, since it's the first thing a lot of people ask.
+
+Your laptop is where photos live. It's not where you look at them. PhotoBridge isn't about making photos viewable — Windows can already do that once you've got the HEIC extension installed. It's about letting your phone be the screen while your laptop stays the storage — so you can browse your full-quality library from the couch, in bed, or handing your phone to someone across the room, without permanently duplicating your entire photo history onto a storage-constrained iPhone.
+
+And saving a photo back to your phone is one tap, not a round-trip. The usual alternatives all have friction: AirDrop needs a Mac, email or Messages means picking a recipient and then re-downloading on the other end, iCloud/OneDrive sync means paying for extra cloud storage and waiting, and a cable means physically going to get the laptop. In PhotoBridge, "I want this one on my phone" is a single tap straight into your camera roll — from wherever you already are.
+
+In short: unlimited-feeling storage on your laptop, full-quality browsing from your phone, and a one-tap bridge between the two when you actually want to keep something. That's the whole app.
+
+---
+
 ## 🚀 How to Start (Quick Run)
 
-1. **Download the Installer**: Go to the [Releases](https://github.com/animesh2411/my-photos-app/releases) page on GitHub and download the latest `PhotoBridgeSetup.exe`.
+1. You can install `PhotoBridge` application in two ways: 
+   * **Microsoft Store (Recommended):** Get it from the [Microsoft Store](https://aka.ms/AA132oh6) directly. <br>
+   * **Download the Installer**: Go to the [Releases](https://github.com/animesh2411/my-photos-app/releases) page on GitHub and download the latest `PhotoBridgeSetup.exe`.
 2. **Install**: Double-click the downloaded setup file to install the application. This will automatically set up a desktop shortcut.
-3. **Launch**: Open the **PhotoBridge** app from your desktop or Start Menu.
-4. **Configure & Start**:
+4. **Launch**: Open the **PhotoBridge** app from your desktop or Start Menu.
+5. **Configure & Start**:
    * Click **Configure Firewall Rule** (One-Time Setup) to allow phone traffic. Click **Yes** on the Windows UAC prompt.
    * Click **Start PhotoBridge Server**.
-5. The dashboard will instantly display the Wi-Fi connection addresses for your mobile devices:
+6. The dashboard will instantly display the Wi-Fi connection addresses for your mobile devices:
    * **Numeric IP**: `Phone: http://192.168.1.8:8000`
    * **Easy Hostname**: `Easy: http://mylaptop.local:8000` (Bookmark this! It uses mDNS so it stays valid even if your numeric IP changes).
 
